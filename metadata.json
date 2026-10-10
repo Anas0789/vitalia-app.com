@@ -1,0 +1,8 @@
+{
+  "name": "Vitalia - Salud, Nutrición y Ejercicio",
+  "description": "Centro integral de salud, alimentación y ejercicio con estimación calórica, análisis por IA y planes personalizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

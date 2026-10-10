@@ -1,0 +1,22 @@
+{
+  "appId": "com.vitalia.health",
+  "appName": "VITALIA",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1E3A2F",
+      "showSpinner": false,
+      "androidSplashResourceName": "splash",
+      "iosSplashResourceName": "Default"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#1E3A2F"
+    }
+  }
+}

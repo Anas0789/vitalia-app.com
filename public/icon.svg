@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142820"/>
+      <stop offset="50%" stop-color="#1E3A2F"/>
+      <stop offset="100%" stop-color="#2D5A43"/>
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ECC71"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <!-- Outer subtle ring -->
+  <circle cx="256" cy="256" r="180" stroke="rgba(255,255,255,0.08)" stroke-width="3" fill="none"/>
+  <!-- Athletic V Monogram with Vitality Leaf / Pulse -->
+  <path d="M148 160 L256 360 L364 160 L320 160 L256 295 L192 160 Z" fill="url(#mintGrad)"/>
+  <circle cx="256" cy="140" r="24" fill="#FFFFFF"/>
+  <circle cx="256" cy="140" r="14" fill="url(#goldGrad)"/>
+  <!-- Subtly styled pulse arc -->
+  <path d="M210 240 Q256 280 302 240" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6"/>
+</svg>
